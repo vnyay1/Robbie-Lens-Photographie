@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #1f2039;
+    background-size: cover;
+}
+
+.conteneurLogin {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+    padding: 40px;
+    transition: all 0.3s ease;
+}
+
+.conteneurLogin:hover {
+    box-shadow: 10px 5px 15px rgba(249, 247, 247, 0.5);
+}
+
+.enTeteLogin {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.enTeteLogin h1 {
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.enTeteLogin p {
+    color: #666;
+    font-size: 14px;
+}
+
+.groupeFormulaire {
+    margin-bottom: 20px;
+}
+
+.groupeFormulaire label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.groupeFormulaire input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.groupeFormulaire input:focus {
+    border-color: #667eea;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+}
+
+.conteneurMotdepasse {
+    position: relative;
+}
+
+.motdepasseOublier a {
+    padding-bottom: 10px;
+    display: block;
+    text-align: right;
+    color: #8E86B5;
+    text-decoration: none;
+}
+
+.motdepasseOublier a:hover {
+    text-decoration: underline;
+}
+
+.bouton {
+    width: 100%;
+    padding: 12px;
+    background-color: #8E86B5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.bouton:hover {
+    background: linear-gradient(90deg ,#696484 , #8788BA );
+    text-decoration: underline;
+}
+
+.inscription {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+.inscription a {
+    color: #8E86B5;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.inscription a:hover {
+    text-decoration: underline;
+}

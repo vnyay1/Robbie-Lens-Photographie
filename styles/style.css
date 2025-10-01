@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+}
+body{
+    font-family: 'Manrope', sans-serif;
+    font-size : 1.1em;
+    background-color: #1f2039;
+}
+a{
+    text-decoration:none;
+    color: #242424 ;
+}
+em {
+    color: #a5b4fc;
+    font-style: normal;
+  }
+h1
+{
+    font-size: 3.5em;
+    color: #a5b4fc;
+    font-family: 'Montserrat' , sans-serif;
+}
+h2{
+    color: #F9F8FF;
+}
+
+p ,
+li {
+    
+    font-size: 1.1em;
+    color: #F9F8FF;
+}
+header,
+footer {
+    background-color: white;
+    padding:  10px 50px;
+}
+.cta{
+    display: inline-block;
+    background: linear-gradient(90deg ,#8E86B5 , #ACAEED );
+    color: white;
+    border-radius: 50px;
+    padding: 20px 30px;
+}
+.bordure1{
+    border-right: 1px #8e86b5 solid;
+    border-bottom: 1px #8e86b5 solid;
+    padding: 50px;
+}
+.bordure1 h2 {
+    margin-top: 30px;
+  }
+  
+  .bordure1 ul {
+    margin-top: 30px;
+  }
+.contenu{
+    width: 50%;
+    margin: auto;
+    padding: 80px;
+}
+a:hover{
+   text-decoration: underline ;
+}
+.cta:hover{
+    background: linear-gradient(90deg ,#696484 , #8788BA );
+    text-decoration: underline;
+}
+.lien-icone :hover{
+    opacity: 0.5;
+}
+.lien-icone{
+    margin-left: 30px;
+}
+footer , nav{
+ display: flex ;
+ flex-direction: row;
+ align-items:center;
+ justify-content:space-between;
+}
+div a{
+    margin: 15px;
+}
+nav a{
+    margin-left: 30px;
+}
+.accueil-photo{
+    background-color : white;
+    padding: 80px;
+}
+.accueil-photo h2 {
+    color: #242424;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+.accueil-introduction{
+    display: flex;
+  flex-direction: row;
+  max-width: 1000px;
+  align-items: center;
+  margin: auto;
+  padding: 50px;
+}
+.accueil-photo div{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 15px;
+    padding: 0;
+}
+.grille-un{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    grid-template-rows: 300px 300px 300px;
+}
+.grille-deux{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    grid-template-rows: 300px 300px 300px;
+}
+ .grille-un img ,
+ .grille-deux img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+ }
+ .pied{
+    position:relative;
+    bottom: 25px;
+ }
+.lien-conteneur-photo{
+    position: relative; 
+}
+.photo-hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5em;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: none;
+  }
+  .lien-conteneur-photo:hover .photo-hover {
+    display: flex;
+  }
+  th,td{
+    border: 1px solid #a5b4fc ;
+    padding: 15px;
+  }
+  table{
+    margin: 0px;
+    border-collapse: collapse;
+    color: white;
+    text-align: center;
+    width: 95%;
+    margin-left : 30px;
+    margin-bottom: 50px;
+    margin-right: 1em;
+  }
+  caption{
+    color: white;
+    font-size: 1.3em;
+    padding-bottom: 30px;
+  }
+  td{
+    padding: 80px;
+  }
+ .section-contact h2{
+    color: #a5b4fc;
+    font-family: 'Montserrat' , sans-serif;
+    text-align: center;
+    padding: 50px;
+ }
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 1000px;
+    margin: auto;
+    color: white;
+}
+.form-nom-email {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+  }
+  .form-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+  }
+  input,
+textarea {
+  padding: 20px;
+  border-radius: 5px;
+  border: none;
+}
+label {
+    margin-bottom: 10px;
+  }
+  input[type='submit'] {
+    width: 200px;
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    padding: 20px 0px 20px 0px;
+  }  
+@media screen and ( max-width: 996px){
+  header nav {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .accueil-introduction , .accueil-photo div , .grille-deux , .grille-un, form{
+    display: flex;
+    flex-direction: column;
+  }
+
+  header nav img {
+    margin-bottom: 20px;
+  }
+
+  header,
+  footer {
+    padding: 20px 20px;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+
+  section {
+    display: flex;
+    flex-direction: column;
+    padding: 50px 20px 50px 20px;
+  }
+
+  nav a {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+  table{
+    display: none;
+  }
+  }
